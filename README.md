@@ -52,7 +52,8 @@ todo-list/
 
 ## Preview
 
-<img width="1496" height="869" alt="image" src="https://github.com/user-attachments/assets/6ef1c4ad-cda7-4a2d-ad45-57ec519eae64" />
+<img width="1413" height="869" alt="image" src="https://github.com/user-attachments/assets/a3a65221-b90d-4d57-91e5-99dd8f2bbb22" />
+
 
 
 ## How to Run
