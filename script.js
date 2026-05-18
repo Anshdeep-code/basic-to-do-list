@@ -61,12 +61,6 @@ document.addEventListener("DOMContentLoaded", () => {
       saveTasks();
     })
 
-    // checkbox.addEventListener("change", (e) => {
-    //   e.stopPropagation(); // prevent toggle from firing
-    //   tasks = tasks.filter((t) => t.id !== task.id);
-    //   saveTasks();
-    // });
-
     toDoList.appendChild(li);
   }
 });
